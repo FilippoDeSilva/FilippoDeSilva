@@ -62,7 +62,7 @@ My professional work spans fintech engineering, developer tooling, third-party i
 *Production fintech systems · Backend architecture · Payment infrastructure*
 
 - **Dashboard Architecture:** Rebuilt the internal dashboard and modernized the business dashboard architecture, addressing structural inefficiencies and improving responsiveness across business workflows.
-- **Performance Engineering:** Combined React Query caching, Redis-backed backend caching, and PostgreSQL query and index optimization to achieve approximately **3× improvement in API response performance**.
+- **Performance Engineering:** Combined React Query caching, Redis-backed backend caching, and PostgreSQL query and index optimization to achieve approximately **3× faster API response times**.
 - **Payment SDK Engineering:** Independently designed, developed, and published the company's Go and Node.js payment gateway SDKs, taking ownership of implementation, testing, developer documentation, and automated release workflows. Served as the **sole maintainer of both SDKs** and directly supported **4+ third-party companies** integrating with YaYa Wallet through them.
 - **Backend Services:** Developed and improved NestJS/TypeScript services and REST APIs, incorporating JWT authentication, role-based access control (RBAC), and reliable transaction workflows based on ACID principles.
 - **Transaction Approval Engine:** Designed and implemented a configurable approval workflow supporting authorization thresholds, parallel approver visibility, pending states, rejection handling, and controlled transaction execution.
@@ -72,7 +72,7 @@ My professional work spans fintech engineering, developer tooling, third-party i
 *Application security · Technology infrastructure · Third-party integrations*
 
 - **Security Assessments:** Conducted web application vulnerability assessments and security testing to identify weaknesses and support remediation.
-- **Third-Party Integrations:** Worked on payment integrations involving payment service organizations (PSOs), payment instrument issuers (PIIs), fintech companies, and other external partners.
+- **Fintech Interoperability & Integrations:** Contributed to delivering payment integrations between fintech companies, enabling cross-platform interoperability, facilitating transactions between institutions, and supporting revenue-generating payment flows.
 - **Payment Integration Tooling:** Contributed to the broader developer ecosystem, including Odoo payment gateway integrations and supporting integration infrastructure.
 
 ### ⚙️ Engineering Principles
