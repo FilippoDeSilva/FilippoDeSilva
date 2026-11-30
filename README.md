@@ -5,63 +5,50 @@
   </a>
 </h1> -->
 
-###
-<h1 align="center">
 <p align="center">
   <img src="https://media4.giphy.com/media/MD0svLSDeudszrNrp0/giphy.gif?cid=6c09b9524s7g29rxautb7bgiywmtzzyh15tg3ipw8399qrw8&ep=v1_internal_gif_by_id&rid=giphy.gif&ct=g" width="100%" alt="Coding and cybersecurity animation" />
 </p>
-</h1>
+
 <h1 align="center">👋 Hi, I'm Filippo De Silva</h1>
+
 <h3 align="center">Full Stack Software Engineer • Application Security • Toolmaker</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,vitest,nestjs,nodejs,express,bun,typescript,python,go,prisma,postgres,mongodb,supabase,firebase,postman,redis,sentry,c,cpp,rust,lua,linux,kali,bash,powershell,docker,git,github" alt="Skills" />
+  <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,vitest,nestjs,nodejs,express,bun,typescript,python,go,prisma,postgres,mongodb,supabase,firebase,postman,redis,sentry,c,cpp,rust,lua,linux,kali,bash,powershell,docker,git,github" alt="Technical skills" />
 </p>
 
 ---
 
 ## 🧠 About Me
 
-I'm **Filippo** — a Full Stack Software Engineer passionate about building reliable systems, simplifying complex workflows, and integrating security into the software development lifecycle.
+I'm **Filippo**, a Full Stack Software Engineer working across application architecture, backend engineering, fintech infrastructure, and application security.
 
-My experience spans fintech systems, backend services, payment integrations, developer SDKs, and performance optimization. I enjoy understanding how systems work under the hood, identifying weaknesses, and turning what I learn into practical solutions.
+I build and improve software systems with an emphasis on **reliability, performance, security, and maintainability**. My professional work includes payment infrastructure, transaction processing, API development, developer SDKs, and third-party integrations.
 
-- 🛠️ **Builder at heart** — production systems, full-stack applications, and developer tools.
-- 🔐 **Security-minded engineer** — application security, API security, vulnerability assessment, and secure development.
-- ⚙️ **Systems thinker** — backend architecture, database optimization, integrations, and performance engineering.
-- 📦 **Currently exploring** — automation, developer tooling, and the BlackRaven webapp.
+Beyond production engineering, I build independent software projects and developer tools, exploring problems that interest me from system design through implementation.
+
+- **Software Engineering** — Full-stack development, backend architecture, API design, and production systems.
+- **Application Security** — Web and API security, vulnerability assessment, authentication, authorization, and secure development.
+- **Systems Engineering** — Performance optimization, database design, caching, integrations, and transaction integrity.
+- **Independent Development** — Developer automation, Linux environments, and software tooling.
 
 > *"First, solve the problem. Then, write the code."* — John Johnson
 
 ---
 
-## ⚙️ Tech Stack
-
-| Category | Tools |
-|---|---|
-| **Frontend** | Next.js, React, TypeScript, Tailwind CSS |
-| **Backend** | Node.js, NestJS, Express, Python, Go |
-| **Automation** | Bash, PowerShell, Python |
-| **Security** | Application Security, API Security, JWT, RBAC, HMAC, Vulnerability Assessment |
-| **Database & Caching** | PostgreSQL, MongoDB, Redis |
-| **Infrastructure & Platforms** | Docker, Supabase, Firebase, Clerk, Convex |
-| **Testing & Monitoring** | Vitest, Postman, Sentry |
-| **Operating Systems** | Linux, Kali Linux, Windows |
-
----
+## 🛠️ Selected Projects & Engineering Work
 
 <p align="center">
-  <img src="assets/projectsBR.png" alt="Projects" width="60%" />
+  <img src="assets/projectsBR.png" alt="Selected Projects" width="60%" />
 </p>
 
-| Project | Description | Tech |
+
+| Project | Overview | Technologies |
 |---|---|---|
-| 🐧 [**Kali Land**](https://github.com/FilippoDeSilva/kali-land) | A modular, customizable Kali Linux environment inspired by opinionated developer distributions, with reproducible configurations, pinned dependencies, and a tailored desktop workflow. | Linux, Kali, Bash, Hyprland, Quickshell |
-| 🧪 [**AutoTest**](https://auto-test-landing.vercel.app) | A developer-tooling project exploring automated test generation and streamlined testing workflows to reduce repetitive work and improve development feedback loops. | Testing Automation, VS Code, CI/CD |
-| 🎬 [**GoPlay**](https://github.com/FilippoDeSilva/go-play) | A personal movie and TV application built around a streaming-style experience, combining media discovery with a modern, responsive interface. | Next.js, TypeScript, Tailwind CSS, TMDB |
-| 🎓 [**Class Unity SMS**](https://github.com/FilippoDeSilva/class-unity-fullstack-SMS) | A full-stack school management platform bringing academic workflows, role-based access, communication, and resource sharing into one application. | Next.js, TypeScript, Prisma, PostgreSQL, Clerk, Supabase, Stream Chat |
-| 🔓 [**Wi-Fi Bruteforce**](https://github.com/FilippoDeSilva/Wi-Fi-Bruteforce) | A multithreaded Python security experiment exploring password-guessing workflows and concurrent execution. | Python, Multithreading |
-| 📥 [**Cursor AI Bypass**](https://github.com/FilippoDeSilva/cursor-ai-bypass) | An experimental Python utility exploring account identifiers and usage-limit detection in a developer tool. | Python |
+| **[Ghion Go SDK](https://github.com/yayawallet/ghion-go-sdk) / [Node.js SDK](https://github.com/yayawallet/ghion-node-sdk)** | YaYa Wallet's company-owned payment gateway SDKs, independently designed, developed, published, and maintained. They provide integration capabilities for multi-channel payments, billing, escrow, direct merchant payments, and webhook handling, backed by developer documentation and automated release workflows. | Go, Node.js, TypeScript, REST APIs, HMAC, GitHub Actions |
+| **[AutoTest](https://auto-test-landing.vercel.app)** | An AI-powered developer tool for generating JavaScript/TypeScript tests from existing or newly initialized projects, with an emphasis on reducing repetitive testing work and improving development feedback loops. | TypeScript, VS Code, Vercel, AI, Testing Automation |
+| **[Kali Land](https://github.com/FilippoDeSilva/kali-land)** | A minimal, non-opinionated Kali Linux desktop foundation focused on reproducible environments, dependency management, system detection, and bring-your-own-shell flexibility. | Linux, Kali Linux, Bash, Hyprland, Quickshell |
+| **[GoPlay](https://github.com/FilippoDeSilva/go-play)** | A mobile media application built around an ad-free streaming experience, with a custom player, media discovery, favorites, watch-later, and offline downloads. | React Native, Expo, TypeScript |
 
 > *"I build tools I wish existed."*
 
@@ -69,26 +56,24 @@ My experience spans fintech systems, backend services, payment integrations, dev
 
 ## 🏗️ Professional Engineering
 
-My professional work spans fintech engineering, developer tooling, third-party integrations, and application security. I focus on solving production problems, improving existing systems, and building reusable components that make software more performant, secure, and easier to integrate.
+My professional work spans fintech engineering, developer tooling, third-party integrations, and application security. I focus on solving production problems, improving existing systems, and building reusable components that make software more performant, secure, and maintainable.
 
-### 💳 YaYa Wallet — Full Stack Software Engineering
+### YaYa Wallet — Full Stack Software Engineer
+*Production fintech systems · Backend architecture · Payment infrastructure*
 
-**Production fintech systems · Backend architecture · Payment integrations**
+- **Dashboard Architecture:** Rebuilt the internal dashboard and modernized the business dashboard architecture, addressing structural inefficiencies and improving responsiveness across business workflows.
+- **Performance Engineering:** Combined React Query caching, Redis-backed backend caching, and PostgreSQL query and index optimization to achieve approximately **3× improvement in API response performance**.
+- **Payment SDK Engineering:** Independently designed, developed, and published the company's Go and Node.js payment gateway SDKs, taking ownership of implementation, testing, developer documentation, and automated release workflows. Served as the **sole maintainer of both SDKs** and directly supported **4+ third-party companies** integrating with YaYa Wallet through them.
+- **Backend Services:** Developed and improved NestJS/TypeScript services and REST APIs, incorporating JWT authentication, role-based access control (RBAC), and reliable transaction workflows based on ACID principles.
+- **Transaction Approval Engine:** Designed and implemented a configurable approval workflow supporting authorization thresholds, parallel approver visibility, pending states, rejection handling, and controlled transaction execution.
+- **Security & Compliance:** Collaborated with the Information Network Security Administration (INSA) to remediate application security findings and support security compliance improvements.
 
-- **Dashboard architecture & performance:** Rebuilt the internal dashboard and migrated the business dashboard to a modernized architecture, addressing performance bottlenecks and improving responsiveness across business workflows.
-- **API & database optimization:** Combined frontend query caching, Redis-backed backend caching, and PostgreSQL query and index optimization to achieve approximately **3× average API performance improvement**.
-- **Payment SDK engineering & integration support:** Developed Node.js and Go payment gateway SDKs, including tests and publishing workflows, and supported third-party organizations—including PSOs, PIIs, and other fintech companies—in integrating with the gateway more efficiently.
-- **Secure backend services:** Built and improved NestJS/TypeScript services, incorporating JWT-based authentication, role-based access control (RBAC), and transactional workflows designed around ACID principles.
-- **Security remediation:** Collaborated with the Information Network Security Administration (INSA) to address application security findings and support security and compliance improvements.
-- **Transaction approval workflows:** Designed, implemented, tested, and deployed an approval workflow engine for transactions requiring authorization before funds could leave an account. The system supports configurable approval thresholds and approver decisions, including pending and rejection states.
+### Ghion Financial — Application Security & Integrations
+*Application security · Technology infrastructure · Third-party integrations*
 
-### 🔐 Ghion Financial — Application Security & Integrations
-
-**Web application security · SDK development · Third-party integrations**
-
-- **Security assessment:** Conducted web application vulnerability assessments and security testing to identify weaknesses and support remediation.
-- **Developer SDKs:** Worked on Node.js and Go SDKs to simplify integration with payment-related services.
-- **Third-party integrations:** Contributed to integrations with payment service organizations (PSOs), payment instrument issuers (PIIs), fintech companies, and other external partners, helping them connect to relevant services using the available SDKs.
+- **Security Assessments:** Conducted web application vulnerability assessments and security testing to identify weaknesses and support remediation.
+- **Third-Party Integrations:** Worked on payment integrations involving payment service organizations (PSOs), payment instrument issuers (PIIs), fintech companies, and other external partners.
+- **Payment Integration Tooling:** Contributed to the broader developer ecosystem, including Odoo payment gateway integrations and supporting integration infrastructure.
 
 ### ⚙️ Engineering Principles
 
@@ -99,30 +84,20 @@ My professional work spans fintech engineering, developer tooling, third-party i
 
 My approach is to understand the system, solve the underlying problem, and deliver improvements that matter beyond the code itself.
 
-## 📈 GitHub Stats
+---
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=FilippoDeSilva&theme=github_dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=FilippoDeSilva&theme=default" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=FilippoDeSilva&theme=github_dark" alt="GitHub contribution overview" width="100%" />
-  </picture>
-</p>
+## 📈 GitHub Statistics
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=FilippoDeSilva&theme=github_dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=FilippoDeSilva&theme=default" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=FilippoDeSilva&theme=github_dark" alt="Stats" height="140" />
-  </picture>
-</p>
-
-<p align="center">
-  <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com?user=FilippoDeSilva&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D&cache_bust=20261130" alt="GitHub contribution streak" width="100%" />
-  </a>
-</p>
-
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://github-readme-stats.vercel.app/api?username=FilippoDeSilva&show_icons=true&hide_border=true&theme=tokyonight" width="100%" alt="GitHub general statistics" />
+    </td>
+    <td width="50%" align="center">
+      <img src="https://streak-stats.demolab.com?user=FilippoDeSilva&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D&cache_bust=20261130" width="100%" alt="GitHub contribution streak" />
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -138,7 +113,7 @@ My approach is to understand the system, solve the underlying problem, and deliv
   <img src="./profile-3d-contrib/profile-night-green.svg" alt="3D GitHub contributions visualization" />
 </p>
 
-###
+---
 
 ## 🌐 Connect with Me
 
@@ -155,8 +130,7 @@ My approach is to understand the system, solve the underlying problem, and deliv
 </p>
 
 ---
-
-> ⏰ *Nothing easy is worth doing!*
-
-<!-- Footer SVG -->
+> *"Nothing easy is worth doing."*
+<!-- Footer SVG intentionally disabled
 [![footer](https://capsule-render.vercel.app/api?type=waving&height=200&color=39FF14&section=footer)](https://github.com/kyechan99/capsule-render)
+-->
