@@ -91,10 +91,10 @@ My approach is to understand the system, solve the underlying problem, and deliv
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=FilippoDeSilva&show_icons=true&hide_border=true&theme=tokyonight&cache_bust=20261204" width="100%" alt="GitHub general statistics" />
+      <img src="https://github-readme-stats.vercel.app/api?username=FilippoDeSilva&show_icons=true&hide_border=true&theme=tokyonight&cache_bust=20261205" width="100%" alt="GitHub general statistics" />
     </td>
     <td width="50%" align="center">
-      <img src="https://streak-stats.demolab.com?user=FilippoDeSilva&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D&cache_bust=20261204" width="100%" alt="GitHub contribution streak" />
+      <img src="https://streak-stats.demolab.com?user=FilippoDeSilva&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D&cache_bust=20261205" width="100%" alt="GitHub contribution streak" />
     </td>
   </tr>
 </table>
